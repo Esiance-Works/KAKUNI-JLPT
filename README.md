@@ -5,10 +5,10 @@ GitHub Pages serves the `docs/` directory from the `main` branch.
 
 ## Public endpoints
 
-- Site: `https://esiance-works.github.io/kakuni-jlpt-public/`
-- Privacy: `https://esiance-works.github.io/kakuni-jlpt-public/privacy/`
-- Terms: `https://esiance-works.github.io/kakuni-jlpt-public/terms/`
-- Remote exam catalog: `https://esiance-works.github.io/kakuni-jlpt-public/remote-exams/catalog.json`
+- Site: `https://esiance-works.github.io/KAKUNI-JLPT/`
+- Privacy: `https://esiance-works.github.io/KAKUNI-JLPT/privacy/`
+- Terms: `https://esiance-works.github.io/KAKUNI-JLPT/terms/`
+- Remote exam catalog: `https://esiance-works.github.io/KAKUNI-JLPT/remote-exams/catalog.json`
 
 The initial catalog is intentionally empty. Bundled Test 02 is not a published remote exam.
 
@@ -35,7 +35,7 @@ A Listening section is never published partially. Publish an ExamSet version onl
 Release asset URL format:
 
 ```text
-https://github.com/Esiance-Works/kakuni-jlpt-public/releases/download/<tag>/<asset-file>
+https://github.com/Esiance-Works/KAKUNI-JLPT/releases/download/<tag>/<asset-file>
 ```
 
 ## GitHub Pages setting
