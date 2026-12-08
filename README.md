@@ -8,6 +8,7 @@ GitHub Pages serves the `docs/` directory from the `main` branch.
 - Site: `https://esiance-works.github.io/KAKUNI-JLPT/`
 - Privacy: `https://esiance-works.github.io/KAKUNI-JLPT/privacy/`
 - Terms: `https://esiance-works.github.io/KAKUNI-JLPT/terms/`
+- Account deletion: `https://esiance-works.github.io/KAKUNI-JLPT/delete-account/`
 - Remote exam catalog: `https://esiance-works.github.io/KAKUNI-JLPT/remote-exams/catalog.json`
 
 The initial catalog is intentionally empty. Bundled Test 02 is not a published remote exam.
