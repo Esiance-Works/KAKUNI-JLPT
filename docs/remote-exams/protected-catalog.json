@@ -1,0 +1,16 @@
+{
+  "schema": "protected-catalog.v1",
+  "revision": 1,
+  "items": [
+    {
+      "access": "points",
+      "packId": "kakuni-original-n4-test-01",
+      "cost": 150,
+      "id": "n4-test-01",
+      "level": "N4",
+      "version": 5,
+      "title": "N4 Mock Test 01",
+      "durationSeconds": 6900
+    }
+  ]
+}
